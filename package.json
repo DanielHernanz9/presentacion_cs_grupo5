@@ -1,0 +1,16 @@
+{
+    "name": "selenium_ejem2",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "test": "node src/test/MessageControllerTest.js"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "puppeteer": "^24.42.0"
+    }
+}
